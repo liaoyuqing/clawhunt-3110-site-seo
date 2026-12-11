@@ -1,0 +1,5 @@
+# command: npm run lint
+
+> member-space-site-web@1.0.0 lint
+> eslint . --ext .ts,.tsx --max-warnings=0
+# exit code: 0

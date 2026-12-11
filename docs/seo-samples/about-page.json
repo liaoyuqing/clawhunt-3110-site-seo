@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "@id": "https://www.member-space.example/about#about-page",
+  "name": "关于云栖会员空间",
+  "url": "https://www.member-space.example/about",
+  "description": "介绍会员空间平台的定位、运营团队与服务网络，以及从场地运营走向产业资源连接的路径。",
+  "inLanguage": "zh-CN",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "云栖会员空间",
+    "url": "https://www.member-space.example"
+  },
+  "mainEntity": {
+    "@id": "https://www.member-space.example/#organization"
+  }
+}

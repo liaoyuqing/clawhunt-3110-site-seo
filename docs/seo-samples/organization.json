@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.member-space.example/#organization",
+  "name": "云栖会员空间",
+  "url": "https://www.member-space.example",
+  "logo": "https://www.member-space.example/og-default.png",
+  "description": "商务会员空间平台，为会员企业提供空间预订、活动运营与产业资源对接服务。",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "滨江大道 88 号",
+    "addressLocality": "上海",
+    "addressRegion": "上海",
+    "postalCode": "200000",
+    "addressCountry": "CN"
+  },
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "contactType": "会员服务",
+      "email": "service@member-space.example",
+      "availableLanguage": [
+        "zh-CN"
+      ]
+    }
+  ]
+}

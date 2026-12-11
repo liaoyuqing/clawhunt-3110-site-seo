@@ -1,0 +1,67 @@
+# command: node scripts/seo-checks.mjs
+site=https://www.member-space.example name=云栖会员空间 base=http://127.0.0.1:3110
+PASS AC1 / canonical | status=200 count=1 href=https://www.member-space.example
+PASS AC1 / description | 45 chars
+PASS AC1 / title | title=首页 | 云栖会员空间
+PASS AC1 / og:image | og:image=https://www.member-space.example/og-default.png
+PASS AC1 /about canonical | status=200 count=1 href=https://www.member-space.example/about
+PASS AC1 /about description | 41 chars
+PASS AC1 /about title | title=关于我们 | 云栖会员空间
+PASS AC1 /about og:image | og:image=https://www.member-space.example/og-default.png
+PASS AC1 /spaces canonical | status=200 count=1 href=https://www.member-space.example/spaces
+PASS AC1 /spaces description | 40 chars
+PASS AC1 /spaces title | title=空间一览 | 云栖会员空间
+PASS AC1 /spaces og:image | og:image=https://www.member-space.example/og-default.png
+PASS AC1 /events canonical | status=200 count=1 href=https://www.member-space.example/events
+PASS AC1 /events description | 40 chars
+PASS AC1 /events title | title=活动日历 | 云栖会员空间
+PASS AC1 /events og:image | og:image=https://www.member-space.example/og-default.png
+PASS AC1 /visit canonical | status=200 count=1 href=https://www.member-space.example/visit
+PASS AC1 /visit description | 39 chars
+PASS AC1 /visit title | title=参观预约 | 云栖会员空间
+PASS AC1 /visit og:image | og:image=https://www.member-space.example/og-default.png
+PASS AC1 /apply canonical | status=200 count=1 href=https://www.member-space.example/apply
+PASS AC1 /apply description | 38 chars
+PASS AC1 /apply title | title=入会申请 | 云栖会员空间
+PASS AC1 /apply og:image | og:image=https://www.member-space.example/og-default.png
+PASS AC1 /spaces/riverfront-hall canonical | status=200 count=1 href=https://www.member-space.example/spaces/riverfront-hall
+PASS AC1 /spaces/riverfront-hall description | 35 chars
+PASS AC1 /spaces/riverfront-hall title | title=滨江会客厅 | 云栖会员空间
+PASS AC1 /spaces/riverfront-hall og:image | og:image=https://www.member-space.example/og/spaces/riverfront-hall.png
+PASS AC1 /spaces/garden-boardroom canonical | status=200 count=1 href=https://www.member-space.example/spaces/garden-boardroom
+PASS AC1 /spaces/garden-boardroom description | 34 chars
+PASS AC1 /spaces/garden-boardroom title | title=花园会议室 | 云栖会员空间
+PASS AC1 /spaces/garden-boardroom og:image | og:image=https://www.member-space.example/og-default.png
+PASS AC1 /events/annual-member-summit canonical | status=200 count=1 href=https://www.member-space.example/events/annual-member-summit
+PASS AC1 /events/annual-member-summit description | 33 chars
+PASS AC1 /events/annual-member-summit title | title=年度会员大会 | 云栖会员空间
+PASS AC1 /events/annual-member-summit og:image | og:image=https://www.member-space.example/og-default.png
+PASS AC1 /events/city-chapter-mixer canonical | status=200 count=1 href=https://www.member-space.example/events/city-chapter-mixer
+PASS AC1 /events/city-chapter-mixer description | 32 chars
+PASS AC1 /events/city-chapter-mixer title | title=城市分会联谊夜 | 云栖会员空间
+PASS AC1 /events/city-chapter-mixer og:image | og:image=https://www.member-space.example/og-default.png
+PASS AC2 sitemap set | status=200 expected=15 actual=15 missing=0 extra=0
+PASS AC2 sitemap absolute urls | sample=https://www.member-space.example
+PASS AC2 sitemap lastmod | lastmod=15 loc=15
+PASS AC2 sitemap excludes unpublished | draft/window/non-public excluded
+PASS AC3 /spaces/not-exist-01 404 | statuses=404,404,404
+PASS AC3 /events/not-exist-01 404 | statuses=404,404,404
+PASS AC3 /spaces/draft-atrium 404 | statuses=404,404,404
+PASS AC4 manage noindex | status=200 robots=noindex, nofollow
+PASS AC4 preview noindex | status=200 robots=noindex, nofollow
+PASS AC4 tokenized draft noindex | status=200 robots=noindex, nofollow
+PASS AC4 robots.txt disallow and sitemap | status=200 manage=true preview=true sitemap=true
+PASS AC1 default og image asset | status=200 type=image/png
+PASS JSON-LD / Organization | blocks=1 type=Organization
+SAMPLE organization.json | E:\AI接单\Clawhunt-4\delivery\work\3110\repo\docs\seo-samples\organization.json
+PASS JSON-LD /about AboutPage | blocks=1 type=AboutPage
+SAMPLE about-page.json | E:\AI接单\Clawhunt-4\delivery\work\3110\repo\docs\seo-samples\about-page.json
+PASS JSON-LD /spaces/riverfront-hall Place | blocks=1 type=Place
+SAMPLE place.json | E:\AI接单\Clawhunt-4\delivery\work\3110\repo\docs\seo-samples\place.json
+PASS JSON-LD place address | url=https://www.member-space.example/spaces/riverfront-hall
+PASS JSON-LD /events/annual-member-summit Event | blocks=1 type=Event
+SAMPLE event.json | E:\AI接单\Clawhunt-4\delivery\work\3110\repo\docs\seo-samples\event.json
+PASS JSON-LD event fields | status=https://schema.org/EventScheduled mode=https://schema.org/OfflineEventAttendanceMode
+
+RESULT: 58 checks passed, 0 failed
+# exit code: 0

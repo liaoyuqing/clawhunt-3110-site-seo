@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "@id": "https://www.member-space.example/spaces/riverfront-hall#place",
+  "name": "滨江会客厅",
+  "description": "滨江会客厅位于园区 B 座三层，落地窗面向江面，配备 4K 投影、双通道同声传译与独立茶歇区。默认课桌式布局八十人，剧院式一百二十人，可拆分为主会场与洽谈区。",
+  "url": "https://www.member-space.example/spaces/riverfront-hall",
+  "image": "https://www.member-space.example/og/spaces/riverfront-hall.png",
+  "maximumAttendeeCapacity": 80,
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "滨江大道 88 号 B 座 3 层",
+    "addressLocality": "上海",
+    "addressRegion": "上海",
+    "postalCode": "200000",
+    "addressCountry": "CN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 31.2354,
+    "longitude": 121.5012
+  },
+  "amenityFeature": [
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "4K 投影",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "同声传译",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "独立茶歇区",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "可拆分布局",
+      "value": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+node_modules/
+site-web/.next/
+site-web/out/
+site-web/test-results/
+site-web/playwright-report/
+site-web/.env.local
+*.tsbuildinfo

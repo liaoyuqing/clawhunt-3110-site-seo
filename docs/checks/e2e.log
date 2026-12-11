@@ -1,0 +1,32 @@
+# command: npx playwright test --reporter=line
+
+Running 22 tests using 1 worker
+
+
+
+[1/22] [chromium] › tests\e2e\seo.spec.ts:67:9 › AC1 canonical and description on every public route › route / has exactly one canonical and a description
+[2/22] [chromium] › tests\e2e\seo.spec.ts:67:9 › AC1 canonical and description on every public route › route /about has exactly one canonical and a description
+[3/22] [chromium] › tests\e2e\seo.spec.ts:67:9 › AC1 canonical and description on every public route › route /spaces has exactly one canonical and a description
+[4/22] [chromium] › tests\e2e\seo.spec.ts:67:9 › AC1 canonical and description on every public route › route /events has exactly one canonical and a description
+[5/22] [chromium] › tests\e2e\seo.spec.ts:67:9 › AC1 canonical and description on every public route › route /visit has exactly one canonical and a description
+[6/22] [chromium] › tests\e2e\seo.spec.ts:67:9 › AC1 canonical and description on every public route › route /apply has exactly one canonical and a description
+[7/22] [chromium] › tests\e2e\seo.spec.ts:67:9 › AC1 canonical and description on every public route › route /spaces/riverfront-hall has exactly one canonical and a description
+[8/22] [chromium] › tests\e2e\seo.spec.ts:67:9 › AC1 canonical and description on every public route › route /spaces/garden-boardroom has exactly one canonical and a description
+[9/22] [chromium] › tests\e2e\seo.spec.ts:67:9 › AC1 canonical and description on every public route › route /events/annual-member-summit has exactly one canonical and a description
+[10/22] [chromium] › tests\e2e\seo.spec.ts:67:9 › AC1 canonical and description on every public route › route /events/city-chapter-mixer has exactly one canonical and a description
+[11/22] [chromium] › tests\e2e\seo.spec.ts:91:5 › AC1 the default og image is served as a png
+[12/22] [chromium] › tests\e2e\seo.spec.ts:98:7 › AC2 sitemap.xml enumerates published entities only › sitemap urls equal the published set
+[13/22] [chromium] › tests\e2e\seo.spec.ts:119:7 › AC2 sitemap.xml enumerates published entities only › sitemap excludes the draft space and out-of-window events
+[14/22] [chromium] › tests\e2e\seo.spec.ts:132:9 › AC3 unknown slugs return a real 404 › repeat visits to /spaces/not-exist-01 keep status 404
+[15/22] [chromium] › tests\e2e\seo.spec.ts:132:9 › AC3 unknown slugs return a real 404 › repeat visits to /events/not-exist-01 keep status 404
+[16/22] [chromium] › tests\e2e\seo.spec.ts:132:9 › AC3 unknown slugs return a real 404 › repeat visits to /spaces/draft-atrium keep status 404
+[17/22] [chromium] › tests\e2e\seo.spec.ts:145:7 › AC4 noindex and robots disallow agree › the manage page is noindex and robots.txt disallows it
+[18/22] [chromium] › tests\e2e\seo.spec.ts:159:7 › AC4 noindex and robots disallow agree › the preview page and the token preview are noindex
+[19/22] [chromium] › tests\e2e\seo.spec.ts:188:9 › structured data › / emits exactly one Organization node
+[20/22] [chromium] › tests\e2e\seo.spec.ts:188:9 › structured data › /about emits exactly one AboutPage node
+[21/22] [chromium] › tests\e2e\seo.spec.ts:188:9 › structured data › /spaces/riverfront-hall emits exactly one Place node
+[22/22] [chromium] › tests\e2e\seo.spec.ts:188:9 › structured data › /events/annual-member-summit emits exactly one Event node
+  22 passed (21.1s)
+(node:34028) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+# exit code: 0
