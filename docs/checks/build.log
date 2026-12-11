@@ -27,7 +27,7 @@ Route (app)                              Size     First Load JS
 ├ ƒ /preview/[slug]                      192 B          96.1 kB
 ├ ƒ /robots.txt                          0 B                0 B
 ├ ƒ /sitemap.xml                         0 B                0 B
-├ ○ /spaces                              191 B          96.1 kB
+├ ○ /spaces                              192 B          96.1 kB
 ├ ƒ /spaces/[slug]                       192 B          96.1 kB
 ├ ○ /visit                               158 B          87.4 kB
 └ ○ /visit/manage                        158 B          87.4 kB

@@ -26,7 +26,7 @@ Running 22 tests using 1 worker
 [20/22] [chromium] › tests\e2e\seo.spec.ts:188:9 › structured data › /about emits exactly one AboutPage node
 [21/22] [chromium] › tests\e2e\seo.spec.ts:188:9 › structured data › /spaces/riverfront-hall emits exactly one Place node
 [22/22] [chromium] › tests\e2e\seo.spec.ts:188:9 › structured data › /events/annual-member-summit emits exactly one Event node
-  22 passed (21.1s)
-(node:34028) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+  22 passed (13.4s)
+(node:44340) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 (Use `node --trace-warnings ...` to show where the warning was created)
 # exit code: 0

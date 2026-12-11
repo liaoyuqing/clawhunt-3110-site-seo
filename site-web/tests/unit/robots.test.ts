@@ -16,7 +16,9 @@ describe('buildRobots', () => {
     expect(disallow).toContain('/visit/manage');
     expect(disallow).toContain('/preview');
     for (const item of disallow) expect(item.startsWith('/')).toBe(true);
-    expect(DISALLOWED_PATHS).toEqual(['/visit/manage', '/preview', '/api/']);
+    expect(DISALLOWED_PATHS).toEqual(['/visit/manage', '/preview']);
+    // 接口前缀不进 Disallow：robots.txt 不应成为后端路径清单
+    expect(disallow).not.toContain('/api/');
   });
 
   it('declares an absolute sitemap url and the canonical host', () => {

@@ -6,10 +6,10 @@
  ✓ tests/unit/metadata.test.ts (8 tests) 11ms
  ✓ tests/unit/jsonld.test.ts (6 tests) 8ms
  ✓ tests/unit/content.test.ts (8 tests) 9ms
- ✓ tests/unit/sitemap.test.ts (9 tests) 9ms
+ ✓ tests/unit/sitemap.test.ts (9 tests) 8ms
 
  Test Files  5 passed (5)
       Tests  34 passed (34)
-   Start at  12:58:25
-   Duration  6.71s (transform 415ms, setup 0ms, collect 753ms, tests 44ms, environment 2ms, prepare 949ms)
+   Start at  13:27:08
+   Duration  4.83s (transform 373ms, setup 0ms, collect 604ms, tests 44ms, environment 1ms, prepare 881ms)
 # exit code: 0

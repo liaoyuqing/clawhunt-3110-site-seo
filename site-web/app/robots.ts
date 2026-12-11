@@ -3,7 +3,8 @@ import { absoluteUrl, siteUrl } from '@/lib/site';
 
 export const dynamic = 'force-dynamic';
 
-export const DISALLOWED_PATHS = ['/visit/manage', '/preview', '/api/'] as const;
+// 只把真正需要隐藏的内部页面放进 Disallow；接口前缀不列，避免 robots.txt 变成后端路径清单。
+export const DISALLOWED_PATHS = ['/visit/manage', '/preview'] as const;
 
 export function buildRobots(): MetadataRoute.Robots {
   return {
